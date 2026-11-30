@@ -197,9 +197,8 @@
       "price": "{amount, number, ::currency/USD}",
       "tagline": "Tutto il negozio parla — 7 giorni di prova gratuita",
       "one": "Tutto quello che c’è in Keeper",
-      "two": "<lead>Il First Sweep copre tutto il negozio</lead> — tema incluso",
-      "three": "Immagini del tema descritte — banner, slider, immagini di sezione, non solo prodotti",
-      "four": "Più margine di manutenzione, per cataloghi attivi",
+      "two": "Immagini del tema descritte — banner, slider, immagini di sezione, non solo prodotti",
+      "three": "Più margine di manutenzione, per cataloghi attivi",
       "cta": "Inizia dalla scansione gratuita"
     },
     "scale": {
@@ -273,7 +272,7 @@
     },
     "firstSweep": {
       "q": "Cos’è un First Sweep e cosa copre l’allowance mensile?",
-      "a": "Il First Sweep scrive il tuo arretrato esistente in anticipo, in pochi giorni — non vieni razionato per mesi. Dopodiché l’allowance mensile deve solo stare al passo con le nuove immagini. Su Curator lo sweep copre tutto il negozio, tema incluso."
+      "a": "Il First Sweep scrive il tuo arretrato esistente in anticipo, in pochi giorni — non vieni razionato per mesi. Dopodiché l’allowance mensile deve solo stare al passo con le nuove immagini."
     },
     "images": {
       "q": "Quali immagini sono coperte — solo i prodotti?",

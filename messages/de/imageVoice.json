@@ -197,9 +197,8 @@
       "price": "{amount, number, ::currency/USD}",
       "tagline": "Der ganze Shop spricht — 7 Tage kostenlos testen",
       "one": "Alles aus Keeper",
-      "two": "<lead>First Sweep deckt den ganzen Shop ab</lead> — Theme inklusive",
-      "three": "Theme-Bilder beschrieben — Banner, Slider, Sektionsbilder, nicht nur Produkte",
-      "four": "Mehr Spielraum für die Pflege aktiver Kataloge",
+      "two": "Theme-Bilder beschrieben — Banner, Slider, Sektionsbilder, nicht nur Produkte",
+      "three": "Mehr Spielraum für die Pflege aktiver Kataloge",
       "cta": "Mit dem kostenlosen Scan starten"
     },
     "scale": {
@@ -273,7 +272,7 @@
     },
     "firstSweep": {
       "q": "Was ist ein First Sweep, und was deckt das Monatskontingent ab?",
-      "a": "Der First Sweep schreibt deinen bestehenden Rückstand vorab, in Tagen — du wirst nicht über Monate rationiert. Danach muss das Monatskontingent nur noch mit neuen Bildern Schritt halten. Bei Curator deckt der Sweep den ganzen Shop ab, Theme inklusive."
+      "a": "Der First Sweep schreibt deinen bestehenden Rückstand vorab, in Tagen — du wirst nicht über Monate rationiert. Danach muss das Monatskontingent nur noch mit neuen Bildern Schritt halten."
     },
     "images": {
       "q": "Welche Bilder sind abgedeckt — nur Produkte?",

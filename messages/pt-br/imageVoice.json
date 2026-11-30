@@ -197,9 +197,8 @@
       "price": "{amount, number, ::currency/USD}",
       "tagline": "A loja inteira fala — 7 dias de teste grátis",
       "one": "Tudo do Keeper",
-      "two": "<lead>O First Sweep cobre a loja inteira</lead> — tema incluído",
-      "three": "Imagens do tema descritas — banners, sliders, imagens de seção, não só produtos",
-      "four": "Mais folga de manutenção, para catálogos ativos",
+      "two": "Imagens do tema descritas — banners, sliders, imagens de seção, não só produtos",
+      "three": "Mais folga de manutenção, para catálogos ativos",
       "cta": "Começar pela análise gratuita"
     },
     "scale": {
@@ -273,7 +272,7 @@
     },
     "firstSweep": {
       "q": "O que é um First Sweep e o que a franquia mensal cobre?",
-      "a": "O First Sweep escreve todo o seu acúmulo já existente de uma vez, em dias — você não fica racionado por meses. Depois disso, a franquia mensal só precisa acompanhar as imagens novas. No Curator o sweep cobre a loja inteira, tema incluído."
+      "a": "O First Sweep escreve todo o seu acúmulo já existente de uma vez, em dias — você não fica racionado por meses. Depois disso, a franquia mensal só precisa acompanhar as imagens novas."
     },
     "images": {
       "q": "Quais imagens são cobertas — só produtos?",

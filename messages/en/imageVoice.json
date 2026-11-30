@@ -197,9 +197,8 @@
       "price": "{amount, number, ::currency/USD}",
       "tagline": "The whole store speaks — 7-day free trial",
       "one": "Everything in Keeper",
-      "two": "<lead>First Sweep covers the whole store</lead> — theme included",
-      "three": "Theme images described — banners, sliders, section imagery, not just products",
-      "four": "More maintenance headroom, for active catalogs",
+      "two": "Theme images described — banners, sliders, section imagery, not just products",
+      "three": "More maintenance headroom, for active catalogs",
       "cta": "Start with the free scan"
     },
     "scale": {
@@ -273,7 +272,7 @@
     },
     "firstSweep": {
       "q": "What’s a First Sweep, and what does the monthly allowance cover?",
-      "a": "The First Sweep writes your existing backlog up front, in days — you’re not rationed over months. After that, the monthly allowance only has to keep up with new images. On Curator the sweep covers the whole store, theme included."
+      "a": "The First Sweep writes your existing backlog up front, in days — you’re not rationed over months. After that, the monthly allowance only has to keep up with new images."
     },
     "images": {
       "q": "Which images are covered — just products?",

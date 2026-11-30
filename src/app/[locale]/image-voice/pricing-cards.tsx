@@ -135,12 +135,7 @@ export function PricingCards() {
         period={t("period")}
         tagline={t("curator.tagline")}
         cta={t("curator.cta")}
-        features={[
-          t("curator.one"),
-          t.rich("curator.two", { lead }),
-          t("curator.three"),
-          t("curator.four"),
-        ]}
+        features={[t("curator.one"), t("curator.two"), t("curator.three")]}
       />
       <Plan
         name={t("scale.name")}
