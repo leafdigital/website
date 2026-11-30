@@ -108,7 +108,12 @@ export function imageVoiceApplication({
 }: {
   locale: string;
   description: string;
-  planNames: { audit: string; keeper: string; curator: string };
+  planNames: {
+    audit: string;
+    keeper: string;
+    curator: string;
+    scale: string;
+  };
 }): JsonLdNode {
   const offer = (name: string, price: number) => ({
     "@type": "Offer",
@@ -136,6 +141,7 @@ export function imageVoiceApplication({
       offer(planNames.audit, PRICING.audit),
       offer(planNames.keeper, PRICING.keeper),
       offer(planNames.curator, PRICING.curator),
+      offer(planNames.scale, PRICING.scale),
     ],
   };
 }

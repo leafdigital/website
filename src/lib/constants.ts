@@ -217,6 +217,16 @@ export const PRICING = {
   audit: 0,
   keeper: 8.9,
   curator: 28.9,
+  scale: 149.9,
+} as const;
+
+/**
+ * Scale's allowances, in images. Mirrors `SCALE_LIMITS` in the app's
+ * `src/plans.ts` — the card prints these, so they move together.
+ */
+export const SCALE_ALLOWANCE = {
+  monthly: 15000,
+  firstSweep: 250000,
 } as const;
 
 /**

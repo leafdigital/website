@@ -199,9 +199,18 @@
       "offerLabel": "Founding Curator",
       "offer": "I <lead>primi {spots, number} merchant</lead> prendono Curator con il <lead>{discount, number, ::percent} di sconto, a vita</lead> — {price, number, ::currency/USD}/mese, e il titolo resta tuo.",
       "one": "Tutto quello che c’è in Keeper",
-      "two": "<lead>Il First Sweep copre tutto il negozio</lead> — tema incluso, con il tetto più alto",
+      "two": "<lead>Il First Sweep copre tutto il negozio</lead> — tema incluso",
       "three": "Immagini del tema descritte — banner, slider, immagini di sezione, non solo prodotti",
-      "four": "Il massimo margine di manutenzione, per cataloghi attivi",
+      "four": "Più margine di manutenzione, per cataloghi attivi",
+      "cta": "Inizia dalla scansione gratuita"
+    },
+    "scale": {
+      "name": "Scale",
+      "price": "{amount, number, ::currency/USD}",
+      "tagline": "Per i cataloghi più grandi — senza prova gratuita",
+      "one": "Tutto quello che c’è in Curator",
+      "two": "<lead>First Sweep fino a {sweep, number} immagini</lead> — i cataloghi più grandi descritti in un colpo solo",
+      "three": "<lead>{monthly, number} immagini al mese</lead> per tenere coperta ogni nuova immagine",
       "cta": "Inizia dalla scansione gratuita"
     },
     "trust": "Qui niente si regge sulla fiducia. L’audit è gratuito per sempre, la scrittura la giudichi sui tuoi prodotti prima di pagare un centesimo, e ogni modifica è annullabile per 30 giorni. L’unica cosa che ti chiediamo di credere è la tua stessa scansione.",

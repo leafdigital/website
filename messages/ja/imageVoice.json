@@ -199,9 +199,18 @@
       "offerLabel": "Founding Curator",
       "offer": "<lead>最初の{spots, number}店舗</lead>は、Curatorを<lead>生涯{discount, number, ::percent}オフ</lead>でご利用いただけます。{price, number, ::currency/USD}/月、そしてその称号はずっとあなたのものです。",
       "one": "Keeperのすべての機能",
-      "two": "<lead>First Sweepがストア全体をカバー</lead>。テーマも含め、最も高いスイープ上限で",
+      "two": "<lead>First Sweepがストア全体をカバー</lead>。テーマも含めて",
       "three": "テーマ画像にも説明を。バナー、スライダー、セクション画像まで。商品だけではありません",
-      "four": "更新の多いカタログ向けに、最も大きなメンテナンス枠",
+      "four": "更新の多いカタログ向けに、より大きなメンテナンス枠",
+      "cta": "無料スキャンから始める"
+    },
+    "scale": {
+      "name": "Scale",
+      "price": "{amount, number, ::currency/USD}",
+      "tagline": "最大規模のカタログ向け — 無料トライアルなし",
+      "one": "Curatorのすべての機能",
+      "two": "<lead>First Sweepは最大{sweep, number}枚</lead>。最大規模のカタログも一度に説明",
+      "three": "<lead>月{monthly, number}枚</lead>で、新しい画像をすべてカバー",
       "cta": "無料スキャンから始める"
     },
     "trust": "ここに、信頼頼みのものは一つもありません。監査はずっと無料。文章は、一円も払う前にあなた自身の商品で判断できます。すべての変更は30日間元に戻せます。信じていただきたいのは、あなた自身のスキャン結果だけです。",

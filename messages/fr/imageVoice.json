@@ -199,9 +199,18 @@
       "offerLabel": "Founding Curator",
       "offer": "Les <lead>{spots, number} premiers marchands</lead> prennent Curator avec <lead>{discount, number, ::percent} de remise, à vie</lead> — {price, number, ::currency/USD}/mois, et le titre reste le vôtre.",
       "one": "Tout ce que contient Keeper",
-      "two": "<lead>Le First Sweep couvre toute la boutique</lead> — thème inclus, avec le plafond de balayage le plus élevé",
+      "two": "<lead>Le First Sweep couvre toute la boutique</lead> — thème inclus",
       "three": "Les images du thème décrites — bannières, carrousels, visuels de section, pas seulement les produits",
-      "four": "La plus grande marge d’entretien, pour les catalogues actifs",
+      "four": "Plus de marge d’entretien, pour les catalogues actifs",
+      "cta": "Commencer par l’analyse gratuite"
+    },
+    "scale": {
+      "name": "Scale",
+      "price": "{amount, number, ::currency/USD}",
+      "tagline": "Pour les plus grands catalogues — sans essai gratuit",
+      "one": "Tout ce que contient Curator",
+      "two": "<lead>First Sweep jusqu’à {sweep, number} images</lead> — les plus grands catalogues décrits d’un seul coup",
+      "three": "<lead>{monthly, number} images par mois</lead> pour garder chaque nouvelle image couverte",
       "cta": "Commencer par l’analyse gratuite"
     },
     "trust": "Rien ici ne repose sur la confiance. L’audit est gratuit à vie, l’écriture se juge sur vos propres produits avant de payer un centime, et chaque modification est annulable pendant 30 jours. La seule chose que nous vous demandons de croire, c’est votre propre analyse.",

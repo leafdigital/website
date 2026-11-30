@@ -199,9 +199,18 @@
       "offerLabel": "Founding Curator",
       "offer": "Die <lead>ersten {spots, number} Händler</lead> bekommen Curator <lead>lebenslang {discount, number, ::percent} günstiger</lead> — {price, number, ::currency/USD}/Mon., und der Titel bleibt deiner.",
       "one": "Alles aus Keeper",
-      "two": "<lead>First Sweep deckt den ganzen Shop ab</lead> — Theme inklusive, mit der höchsten Sweep-Obergrenze",
+      "two": "<lead>First Sweep deckt den ganzen Shop ab</lead> — Theme inklusive",
       "three": "Theme-Bilder beschrieben — Banner, Slider, Sektionsbilder, nicht nur Produkte",
-      "four": "Der meiste Spielraum für die Pflege aktiver Kataloge",
+      "four": "Mehr Spielraum für die Pflege aktiver Kataloge",
+      "cta": "Mit dem kostenlosen Scan starten"
+    },
+    "scale": {
+      "name": "Scale",
+      "price": "{amount, number, ::currency/USD}",
+      "tagline": "Für die größten Kataloge — ohne kostenlose Testphase",
+      "one": "Alles aus Curator",
+      "two": "<lead>First Sweep für bis zu {sweep, number} Bilder</lead> — auch die größten Kataloge in einem Durchgang beschrieben",
+      "three": "<lead>{monthly, number} Bilder pro Monat</lead>, damit jedes neue Bild abgedeckt bleibt",
       "cta": "Mit dem kostenlosen Scan starten"
     },
     "trust": "Nichts hier läuft auf Vertrauen. Der Audit ist für immer kostenlos, die Texte beurteilst du an deinen eigenen Produkten, bevor du einen Cent zahlst, und jede Änderung ist 30 Tage lang widerrufbar. Das Einzige, was du glauben musst, ist dein eigener Scan.",

@@ -7,11 +7,12 @@ import {
   FOUNDING_CURATOR_PRICE,
   OFFER,
   PRICING,
+  SCALE_ALLOWANCE,
 } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 /**
- * Three plans, and the argument is the order: the free one is a real plan,
+ * Four plans, and the argument is the order: the free one is a real plan,
  * not a trial. Curator is the only featured card — a floating pill, a green
  * wash, and the founder offer stated in a filled tile inside it, because an
  * offer that reads as fine print does not get taken.
@@ -114,7 +115,10 @@ export function PricingCards() {
   );
 
   return (
-    <div data-reveal-group className="mt-14 grid gap-[18px] lg:grid-cols-3">
+    <div
+      data-reveal-group
+      className="mt-14 grid gap-[18px] md:grid-cols-2 xl:grid-cols-4"
+    >
       <Plan
         name={t("audit.name")}
         price={t("audit.price", { amount: PRICING.audit })}
@@ -166,6 +170,18 @@ export function PricingCards() {
           t.rich("curator.two", { lead }),
           t("curator.three"),
           t("curator.four"),
+        ]}
+      />
+      <Plan
+        name={t("scale.name")}
+        price={t("scale.price", { amount: PRICING.scale })}
+        period={t("period")}
+        tagline={t("scale.tagline")}
+        cta={t("scale.cta")}
+        features={[
+          t("scale.one"),
+          t.rich("scale.two", { lead, sweep: SCALE_ALLOWANCE.firstSweep }),
+          t.rich("scale.three", { lead, monthly: SCALE_ALLOWANCE.monthly }),
         ]}
       />
     </div>

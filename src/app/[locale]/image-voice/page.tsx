@@ -146,6 +146,7 @@ export default function ImageVoicePage() {
               audit: t("pricing.audit.name"),
               keeper: t("pricing.keeper.name"),
               curator: t("pricing.curator.name"),
+              scale: t("pricing.scale.name"),
             },
           }),
           imageVoiceVideo({

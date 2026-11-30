@@ -199,9 +199,18 @@
       "offerLabel": "Founding Curator",
       "offer": "The <lead>first {spots, number} merchants</lead> take Curator at <lead>{discount, number, ::percent} off, for life</lead> — {price, number, ::currency/USD}/mo, and the title stays yours.",
       "one": "Everything in Keeper",
-      "two": "<lead>First Sweep covers the whole store</lead> — theme included, with the highest sweep ceiling",
+      "two": "<lead>First Sweep covers the whole store</lead> — theme included",
       "three": "Theme images described — banners, sliders, section imagery, not just products",
-      "four": "The most maintenance headroom, for active catalogs",
+      "four": "More maintenance headroom, for active catalogs",
+      "cta": "Start with the free scan"
+    },
+    "scale": {
+      "name": "Scale",
+      "price": "{amount, number, ::currency/USD}",
+      "tagline": "For the largest catalogs — no free trial",
+      "one": "Everything in Curator",
+      "two": "<lead>First Sweep of up to {sweep, number} images</lead> — the largest catalogs written in one go",
+      "three": "<lead>{monthly, number} images a month</lead> to keep every new one covered",
       "cta": "Start with the free scan"
     },
     "trust": "Nothing here runs on trust. The audit is free forever, the writing is judged on your own products before you pay a cent, and every change is undoable for 30 days. The only thing we ask you to believe is your own scan.",

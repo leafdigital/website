@@ -199,9 +199,18 @@
       "offerLabel": "Founding Curator",
       "offer": "Os <lead>primeiros {spots, number} lojistas</lead> levam o Curator com <lead>{discount, number, ::percent} de desconto, para sempre</lead> — {price, number, ::currency/USD}/mês, e o título continua sendo seu.",
       "one": "Tudo do Keeper",
-      "two": "<lead>O First Sweep cobre a loja inteira</lead> — tema incluído, com o maior teto de varredura",
+      "two": "<lead>O First Sweep cobre a loja inteira</lead> — tema incluído",
       "three": "Imagens do tema descritas — banners, sliders, imagens de seção, não só produtos",
-      "four": "A maior folga de manutenção, para catálogos ativos",
+      "four": "Mais folga de manutenção, para catálogos ativos",
+      "cta": "Começar pela análise gratuita"
+    },
+    "scale": {
+      "name": "Scale",
+      "price": "{amount, number, ::currency/USD}",
+      "tagline": "Para os maiores catálogos — sem teste grátis",
+      "one": "Tudo do Curator",
+      "two": "<lead>First Sweep de até {sweep, number} imagens</lead> — os maiores catálogos descritos de uma vez",
+      "three": "<lead>{monthly, number} imagens por mês</lead> para manter cada imagem nova coberta",
       "cta": "Começar pela análise gratuita"
     },
     "trust": "Nada aqui depende de confiança. A auditoria é gratuita para sempre, a escrita você julga nos seus próprios produtos antes de pagar um centavo, e toda mudança é reversível por 30 dias. A única coisa que pedimos que você acredite é a sua própria análise.",

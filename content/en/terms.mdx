@@ -1,5 +1,6 @@
 import {
   APP_NAME,
+  FOUNDING_CURATOR_DISCOUNT,
   FOUNDING_CURATOR_PRICE,
   OFFER,
   PRICING,
@@ -46,8 +47,9 @@ by your agreement with Shopify, and nothing here changes it.
 
 - **Prices are published.** The current plans are on
   the [{APP_NAME} page](/image-voice#pricing): Audit at
-  ${PRICING.audit.toFixed(2)}, Keeper at ${PRICING.keeper.toFixed(2)} a month
-  and Curator at ${PRICING.curator.toFixed(2)} a month, in US dollars. There are
+  ${PRICING.audit.toFixed(2)}, Keeper at ${PRICING.keeper.toFixed(2)} a month,
+  Curator at ${PRICING.curator.toFixed(2)} a month and Scale at
+  ${PRICING.scale.toFixed(2)} a month, in US dollars. There are
   no custom quotes and no annual contracts.
 - **Shopify bills you, not us.** Charges appear on your Shopify invoice and are
   collected by Shopify under your agreement with them. We never see or store
@@ -56,13 +58,15 @@ by your agreement with Shopify, and nothing here changes it.
   keep the app installed, within the allowances shown on the plan.
 - **Paid plans renew monthly** until you downgrade or uninstall. Allowances are
   per plan and per billing month, as shown on the pricing page.
-- **Paid plans start with a 14-day free trial.** You approve the subscription
-  in Shopify when you install and choose Keeper or Curator. The first charge
-  comes when the 14 days end — uninstall or downgrade before then and you are
-  not charged.
+- **Keeper and Curator start with a 14-day free trial.** You approve the
+  subscription in Shopify when you install and choose Keeper or Curator. The
+  first charge comes when the 14 days end — uninstall or downgrade before then
+  and you are not charged.
+- **Scale has no free trial.** You are charged when you approve the
+  subscription in Shopify.
 - **Founding Curator.** The first {OFFER.foundingCurators} stores to take the
-  offer pay ${FOUNDING_CURATOR_PRICE.toFixed(2)} a month for Curator — half
-  price — for as long as that subscription stays active. Cancelling ends it; it
+  offer pay ${FOUNDING_CURATOR_PRICE.toFixed(2)} a month for Curator —{" "}
+  {Math.round(FOUNDING_CURATOR_DISCOUNT \* 100)}% off — for as long as that subscription stays active. Cancelling ends it; it
   does not transfer to another store.
 - **Price changes.** If we change the price of a plan you are on, we will tell
   you at least 30 days before the new price applies to you, and you can
