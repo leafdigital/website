@@ -13,7 +13,7 @@
     },
     "billing": {
       "q": "Come funziona la fatturazione?",
-      "a": "La fatturazione passa da Shopify: prezzi mensili fissi con limiti di utilizzo, senza sorprese a consumo. I piani a pagamento includono 14 giorni di prova. Disdici dall'admin Shopify quando vuoi; tutto ciò che è già stato scritto resta nel tuo negozio."
+      "a": "La fatturazione passa da Shopify: prezzi mensili fissi con limiti di utilizzo, senza sorprese a consumo. Keeper e Curator includono 7 giorni di prova. Disdici dall'admin Shopify quando vuoi; tutto ciò che è già stato scritto resta nel tuo negozio."
     },
     "scope": {
       "q": "Cosa toccano le app Leaf nel mio negozio?",

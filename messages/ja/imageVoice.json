@@ -184,7 +184,7 @@
     "keeper": {
       "name": "Keeper",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "カタログ全体を書き上げる — 14日間無料トライアル",
+      "tagline": "カタログ全体を書き上げる — 7日間無料トライアル",
       "one": "Auditのすべての機能",
       "two": "<lead>First Sweep：</lead>商品カタログを最初にまとめて書き上げます。何か月もかけて小出しにはしません",
       "three": "毎月の枠で、新しい画像をすべてカバー",
@@ -195,9 +195,7 @@
     "curator": {
       "name": "Curator",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "ストア全体が語り出す — 14日間無料トライアル",
-      "offerLabel": "Founding Curator",
-      "offer": "<lead>最初の{spots, number}店舗</lead>は、Curatorを<lead>生涯{discount, number, ::percent}オフ</lead>でご利用いただけます。{price, number, ::currency/USD}/月、そしてその称号はずっとあなたのものです。",
+      "tagline": "ストア全体が語り出す — 7日間無料トライアル",
       "one": "Keeperのすべての機能",
       "two": "<lead>First Sweepがストア全体をカバー</lead>。テーマも含めて",
       "three": "テーマ画像にも説明を。バナー、スライダー、セクション画像まで。商品だけではありません",

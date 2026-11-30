@@ -13,7 +13,7 @@
     },
     "billing": {
       "q": "Comment fonctionne la facturation ?",
-      "a": "La facturation passe par Shopify : des tarifs mensuels fixes avec des plafonds d'usage, sans surprise à la consommation. Les offres payantes incluent 14 jours d'essai. Résiliez depuis l'admin Shopify à tout moment ; tout ce qui a déjà été écrit reste dans votre boutique."
+      "a": "La facturation passe par Shopify : des tarifs mensuels fixes avec des plafonds d'usage, sans surprise à la consommation. Keeper et Curator incluent 7 jours d'essai. Résiliez depuis l'admin Shopify à tout moment ; tout ce qui a déjà été écrit reste dans votre boutique."
     },
     "scope": {
       "q": "À quoi les apps Leaf touchent-elles dans ma boutique ?",

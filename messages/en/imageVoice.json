@@ -184,7 +184,7 @@
     "keeper": {
       "name": "Keeper",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "Full catalog written — 14-day free trial",
+      "tagline": "Full catalog written — 7-day free trial",
       "one": "Everything in Audit",
       "two": "<lead>First Sweep:</lead> your product catalog written up front, not rationed over months",
       "three": "Monthly allowance keeps every new image covered",
@@ -195,9 +195,7 @@
     "curator": {
       "name": "Curator",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "The whole store speaks — 14-day free trial",
-      "offerLabel": "Founding Curator",
-      "offer": "The <lead>first {spots, number} merchants</lead> take Curator at <lead>{discount, number, ::percent} off, for life</lead> — {price, number, ::currency/USD}/mo, and the title stays yours.",
+      "tagline": "The whole store speaks — 7-day free trial",
       "one": "Everything in Keeper",
       "two": "<lead>First Sweep covers the whole store</lead> — theme included",
       "three": "Theme images described — banners, sliders, section imagery, not just products",

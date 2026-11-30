@@ -1,28 +1,18 @@
 import { useTranslations } from "next-intl";
 import { TrackedExternalLink } from "@/components/analytics/tracked-external-link";
 import { Button } from "@/components/ui/button";
-import {
-  APP_INSTALL_URL,
-  FOUNDING_CURATOR_DISCOUNT,
-  FOUNDING_CURATOR_PRICE,
-  OFFER,
-  PRICING,
-  SCALE_ALLOWANCE,
-} from "@/lib/constants";
+import { APP_INSTALL_URL, PRICING, SCALE_ALLOWANCE } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 /**
  * Four plans, and the argument is the order: the free one is a real plan,
- * not a trial. Curator is the only featured card — a floating pill, a green
- * wash, and the founder offer stated in a filled tile inside it, because an
- * offer that reads as fine print does not get taken.
+ * not a trial. Curator is the only featured card — a floating pill and a
+ * green wash.
  *
  * Every button points at the same place. There is nothing to buy on this
  * page: you install, you scan, you decide.
  *
- * v2 adds the hover lift and makes the founder tile breathe: it is the one
- * offer on the page with a countdown behind it, and a tile that sits
- * perfectly still reads as boilerplate.
+ * v2 adds the hover lift.
  */
 function Plan({
   name,
@@ -33,7 +23,6 @@ function Plan({
   cta,
   featured = false,
   featuredLabel,
-  offer,
 }: {
   name: string;
   price: string;
@@ -43,7 +32,6 @@ function Plan({
   cta: string;
   featured?: boolean;
   featuredLabel?: string;
-  offer?: React.ReactNode;
 }) {
   return (
     <div
@@ -79,7 +67,6 @@ function Plan({
         </p>
         <p className="text-ink-faint mt-1 text-sm">{tagline}</p>
       </div>
-      {offer}
       <ul className="flex flex-col gap-2.5 text-base leading-[1.5] sm:text-sm">
         {features.map((feature, i) => (
           <li key={i}>{feature}</li>
@@ -148,23 +135,6 @@ export function PricingCards() {
         period={t("period")}
         tagline={t("curator.tagline")}
         cta={t("curator.cta")}
-        offer={
-          /* A filled green tile, not a dashed note: this is the one place on
-           * the page where the offer has to outrank the plan around it. */
-          <aside className="bg-primary border-brand-800/50 animate-glow-pulse rounded-lg border-[1.5px] px-4 py-3.5 shadow-[0_6px_18px_rgb(46_125_50/0.25)]">
-            <p className="text-[12px] font-bold tracking-[0.06em] text-white/75 uppercase">
-              {t("curator.offerLabel")}
-            </p>
-            <p className="mt-1 text-sm leading-[1.5] text-white">
-              {t.rich("curator.offer", {
-                lead: (chunks) => <strong>{chunks}</strong>,
-                spots: OFFER.foundingCurators,
-                discount: FOUNDING_CURATOR_DISCOUNT,
-                price: FOUNDING_CURATOR_PRICE,
-              })}
-            </p>
-          </aside>
-        }
         features={[
           t("curator.one"),
           t.rich("curator.two", { lead }),

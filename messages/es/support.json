@@ -13,7 +13,7 @@
     },
     "billing": {
       "q": "¿Cómo funciona la facturación?",
-      "a": "La facturación va a través de Shopify: precios mensuales fijos con límites de uso, sin sorpresas por consumo. Los planes de pago incluyen 14 días de prueba. Cancela desde el admin de Shopify cuando quieras; todo lo ya escrito se queda en tu tienda."
+      "a": "La facturación va a través de Shopify: precios mensuales fijos con límites de uso, sin sorpresas por consumo. Keeper y Curator incluyen 7 días de prueba. Cancela desde el admin de Shopify cuando quieras; todo lo ya escrito se queda en tu tienda."
     },
     "scope": {
       "q": "¿Qué tocan las apps de Leaf en mi tienda?",

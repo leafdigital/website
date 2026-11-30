@@ -184,7 +184,7 @@
     "keeper": {
       "name": "Keeper",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "Catálogo entero escrito — 14 días de prueba gratis",
+      "tagline": "Catálogo entero escrito — 7 días de prueba gratis",
       "one": "Todo lo de Audit",
       "two": "<lead>First Sweep:</lead> tu catálogo de productos escrito de entrada, no racionado durante meses",
       "three": "La cuota mensual mantiene cubierta cada imagen nueva",
@@ -195,9 +195,7 @@
     "curator": {
       "name": "Curator",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "Toda la tienda habla — 14 días de prueba gratis",
-      "offerLabel": "Founding Curator",
-      "offer": "Los <lead>primeros {spots, number} comercios</lead> se llevan Curator con un <lead>{discount, number, ::percent} de descuento, de por vida</lead> — {price, number, ::currency/USD}/mes, y el título se queda contigo.",
+      "tagline": "Toda la tienda habla — 7 días de prueba gratis",
       "one": "Todo lo de Keeper",
       "two": "<lead>El First Sweep cubre toda la tienda</lead> — tema incluido",
       "three": "Imágenes del tema descritas — banners, sliders, imágenes de sección, no solo productos",

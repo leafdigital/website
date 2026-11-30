@@ -184,7 +184,7 @@
     "keeper": {
       "name": "Keeper",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "카탈로그 전체 작성 — 14일 무료 체험",
+      "tagline": "카탈로그 전체 작성 — 7일 무료 체험",
       "one": "Audit의 모든 기능",
       "two": "<lead>First Sweep:</lead> 상품 카탈로그를 몇 달에 걸쳐 나눠 주지 않고 처음에 한꺼번에 작성",
       "three": "월 사용량으로 새 이미지를 빠짐없이 커버",
@@ -195,9 +195,7 @@
     "curator": {
       "name": "Curator",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "스토어 전체가 말해요 — 14일 무료 체험",
-      "offerLabel": "Founding Curator",
-      "offer": "<lead>선착순 {spots, number}명의 판매자</lead>는 Curator를 <lead>평생 {discount, number, ::percent} 할인</lead>된 가격에 이용해요. 월 {price, number, ::currency/USD}, 그리고 그 타이틀은 계속 당신 거예요.",
+      "tagline": "스토어 전체가 말해요 — 7일 무료 체험",
       "one": "Keeper의 모든 기능",
       "two": "<lead>First Sweep이 스토어 전체를 커버</lead> — 테마 포함",
       "three": "테마 이미지까지 설명 — 상품뿐 아니라 배너, 슬라이더, 섹션 이미지",
