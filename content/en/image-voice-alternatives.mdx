@@ -1,4 +1,4 @@
-import { APP_NAME, PRICING } from "@/lib/constants";
+import { ALLOWANCE, APP_NAME, PRICING } from "@/lib/constants";
 
 export const meta = {
   title: "Alternatives to AltText.ai, AltKing and Pixc",
@@ -28,8 +28,7 @@ need several months to work through it."
 Alternatives, by what you would rather pay for:
 
 - **The backlog, once.** {APP_NAME}'s paid plans open with a First Sweep that
-  writes your existing backlog up front, in days; the monthly allowance after that
-  only covers new images. ${PRICING.keeper.toFixed(2)} or ${PRICING.curator.toFixed(2)} a month.
+  writes your existing backlog up front, in days — up to {ALLOWANCE.keeper.firstSweep.toLocaleString("en-US")} images on Keeper, {ALLOWANCE.curator.firstSweep.toLocaleString("en-US")} on Curator and {ALLOWANCE.scale.firstSweep.toLocaleString("en-US")} on Scale; the monthly allowance after that covers new images. ${PRICING.keeper.toFixed(2)}, ${PRICING.curator.toFixed(2)} or ${PRICING.scale.toFixed(2)} a month.
 - **Credits that never expire.** Alt Text Generator AI's credits "never expire"
   and "roll over." Read its billing notes first — [our comparison
   covers them](/image-voice/vs-alttextgenerator).

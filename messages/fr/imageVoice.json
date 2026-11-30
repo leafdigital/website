@@ -169,7 +169,7 @@
   "pricing": {
     "kicker": "Tarifs",
     "title": "La magie opère avant de payer",
-    "sub": "Jugez l’écriture sur vos propres produits, gratuitement, à vie. Quand vous vous abonnez, le First Sweep écrit tout votre arriéré d’emblée — le quota mensuel ne sert plus qu’à couvrir les nouvelles images.",
+    "sub": "Jugez la rédaction sur vos propres produits, gratuitement, pour toujours. Quand vous vous abonnez, le First Sweep écrit votre retard d’un coup, dans la limite du quota de votre offre — ensuite, le quota mensuel couvre les nouvelles images.",
     "period": "/mois",
     "featured": "Périmètre complet",
     "audit": {
@@ -184,10 +184,10 @@
     "keeper": {
       "name": "Keeper",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "Tout le catalogue écrit — 7 jours d’essai gratuit",
+      "tagline": "Images produits écrites — 7 jours d’essai gratuit",
       "one": "Tout ce que contient Audit",
-      "two": "<lead>First Sweep :</lead> votre catalogue produits écrit d’emblée, pas rationné sur des mois",
-      "three": "Le quota mensuel garde chaque nouvelle image couverte",
+      "two": "<lead>First Sweep jusqu’à {sweep, number} images</lead>, écrites d’un coup, pas rationnées sur des mois",
+      "three": "<lead>{monthly, number} images par mois</lead> pour les nouveaux ajouts",
       "four": "Pilote automatique : les nouvelles images décrites automatiquement — une fois que vous avez validé son goût",
       "five": "Un récapitulatif hebdomadaire dans votre boîte mail, signé par une personne",
       "cta": "Commencer par l’analyse gratuite"
@@ -195,10 +195,11 @@
     "curator": {
       "name": "Curator",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "Toute la boutique parle — 7 jours d’essai gratuit",
+      "tagline": "Images produits et du thème — 7 jours d’essai gratuit",
       "one": "Tout ce que contient Keeper",
-      "two": "Les images du thème décrites — bannières, carrousels, visuels de section, pas seulement les produits",
-      "three": "Plus de marge d’entretien, pour les catalogues actifs",
+      "two": "<lead>First Sweep jusqu’à {sweep, number} images</lead>, écrites d’un coup",
+      "three": "<lead>{monthly, number} images par mois</lead> pour les nouveaux ajouts",
+      "four": "Les images du thème décrites — bannières, carrousels, visuels de section, pas seulement les produits",
       "cta": "Commencer par l’analyse gratuite"
     },
     "scale": {
@@ -207,7 +208,7 @@
       "tagline": "Pour les plus grands catalogues — sans essai gratuit",
       "one": "Tout ce que contient Curator",
       "two": "<lead>First Sweep jusqu’à {sweep, number} images</lead> — les plus grands catalogues décrits d’un seul coup",
-      "three": "<lead>{monthly, number} images par mois</lead> pour garder chaque nouvelle image couverte",
+      "three": "<lead>{monthly, number} images par mois</lead> pour les nouveaux ajouts",
       "cta": "Commencer par l’analyse gratuite"
     },
     "trust": "Rien ici ne repose sur la confiance. L’audit est gratuit à vie, l’écriture se juge sur vos propres produits avant de payer un centime, et chaque modification est annulable pendant 30 jours. La seule chose que nous vous demandons de croire, c’est votre propre analyse.",
@@ -272,15 +273,15 @@
     },
     "firstSweep": {
       "q": "C’est quoi un First Sweep, et que couvre l’allocation mensuelle ?",
-      "a": "Le First Sweep écrit votre retard existant d’un coup, en quelques jours — vous n’êtes pas rationné sur des mois. Ensuite, l’allocation mensuelle n’a plus qu’à suivre le rythme des nouvelles images."
+      "a": "Le First Sweep écrit votre retard existant d’un coup, en quelques jours, au lieu de le rationner sur des mois — jusqu’à {keeperSweep, number} images sur Keeper, {curatorSweep, number} sur Curator et {scaleSweep, number} sur Scale. Ensuite, le quota mensuel couvre les nouvelles images."
     },
     "images": {
       "q": "Quelles images sont couvertes — seulement les produits ?",
-      "a": "Keeper couvre votre catalogue produits. Curator couvre toute la boutique — images de thème, bannières, sliders, visuels de sections. L’audit vous montre les deux chiffres, pour que vous sachiez de quel palier votre boutique a réellement besoin avant de payer."
+      "a": "Keeper décrit les images produits. Curator ajoute le reste de la boutique — images du thème, bannières, sliders, images de section. L’audit vous montre les deux chiffres, pour savoir quelle offre votre boutique demande vraiment avant de payer."
     },
     "hugeCatalog": {
       "q": "Mon catalogue est énorme — plus de 20 000 images.",
-      "a": "Le First Sweep s’attaque d’abord aux images qui en ont besoin — descriptions manquantes et déchets en premier, pas un passage aveugle sur tout ce que vous possédez. Et si le plafond de Curator ne suffit toujours pas pour un catalogue de votre taille, écrivez-nous : nous trouverons volontiers une solution. Cette conversation coûte moins cher, à vous comme à nous, qu’un forfait mal taillé."
+      "a": "Le First Sweep s’attaque d’abord aux images qui en ont besoin — descriptions manquantes et bâclées en premier, pas un passage à l’aveugle sur tout ce que vous possédez. Si c’est encore plus que les {curatorSweep, number} de Curator, le First Sweep de Scale va jusqu’à {scaleSweep, number} images, puis {scaleMonthly, number} par mois."
     }
   },
   "cta": {

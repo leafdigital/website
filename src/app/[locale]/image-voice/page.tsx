@@ -14,7 +14,13 @@ import { Button } from "@/components/ui/button";
 import { PillBadge } from "@/components/ui/pill-badge";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Link } from "@/i18n/navigation";
-import { APP_INSTALL_URL, APP_NAME, SAMPLE, SITE_NAME } from "@/lib/constants";
+import {
+  ALLOWANCE,
+  APP_INSTALL_URL,
+  APP_NAME,
+  SAMPLE,
+  SITE_NAME,
+} from "@/lib/constants";
 import { absoluteUrl, localeMetadata } from "@/lib/metadata";
 import {
   breadcrumbs,
@@ -128,7 +134,12 @@ export default function ImageVoicePage() {
    * describes them. One source, so the two can never disagree. */
   const faq = faqKeys.map((key) => ({
     q: t(`faq.${key}.q`),
-    a: t(`faq.${key}.a`),
+    a: t(`faq.${key}.a`, {
+      keeperSweep: ALLOWANCE.keeper.firstSweep,
+      curatorSweep: ALLOWANCE.curator.firstSweep,
+      scaleSweep: ALLOWANCE.scale.firstSweep,
+      scaleMonthly: ALLOWANCE.scale.monthly,
+    }),
   }));
   const lead = (chunks: React.ReactNode) => (
     <strong className="text-foreground font-semibold">{chunks}</strong>

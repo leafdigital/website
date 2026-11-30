@@ -1,7 +1,7 @@
 import { useTranslations } from "next-intl";
 import { TrackedExternalLink } from "@/components/analytics/tracked-external-link";
 import { Button } from "@/components/ui/button";
-import { APP_INSTALL_URL, PRICING, SCALE_ALLOWANCE } from "@/lib/constants";
+import { ALLOWANCE, APP_INSTALL_URL, PRICING } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 /**
@@ -121,8 +121,8 @@ export function PricingCards() {
         cta={t("keeper.cta")}
         features={[
           t("keeper.one"),
-          t.rich("keeper.two", { lead }),
-          t("keeper.three"),
+          t.rich("keeper.two", { lead, sweep: ALLOWANCE.keeper.firstSweep }),
+          t.rich("keeper.three", { lead, monthly: ALLOWANCE.keeper.monthly }),
           t("keeper.four"),
           t("keeper.five"),
         ]}
@@ -135,7 +135,12 @@ export function PricingCards() {
         period={t("period")}
         tagline={t("curator.tagline")}
         cta={t("curator.cta")}
-        features={[t("curator.one"), t("curator.two"), t("curator.three")]}
+        features={[
+          t("curator.one"),
+          t.rich("curator.two", { lead, sweep: ALLOWANCE.curator.firstSweep }),
+          t.rich("curator.three", { lead, monthly: ALLOWANCE.curator.monthly }),
+          t("curator.four"),
+        ]}
       />
       <Plan
         name={t("scale.name")}
@@ -145,8 +150,8 @@ export function PricingCards() {
         cta={t("scale.cta")}
         features={[
           t("scale.one"),
-          t.rich("scale.two", { lead, sweep: SCALE_ALLOWANCE.firstSweep }),
-          t.rich("scale.three", { lead, monthly: SCALE_ALLOWANCE.monthly }),
+          t.rich("scale.two", { lead, sweep: ALLOWANCE.scale.firstSweep }),
+          t.rich("scale.three", { lead, monthly: ALLOWANCE.scale.monthly }),
         ]}
       />
     </div>

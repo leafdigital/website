@@ -221,12 +221,14 @@ export const PRICING = {
 } as const;
 
 /**
- * Scale's allowances, in images. Mirrors `SCALE_LIMITS` in the app's
- * `src/plans.ts` — the card prints these, so they move together.
+ * Each paid plan's allowances, in images. Mirrors `STARTER_LIMITS`,
+ * `GROWTH_LIMITS` and `SCALE_LIMITS` in the app's `src/plans.ts` — the cards,
+ * the FAQ and the comparison pages print these, so they move together.
  */
-export const SCALE_ALLOWANCE = {
-  monthly: 15000,
-  firstSweep: 250000,
+export const ALLOWANCE = {
+  keeper: { monthly: 500, firstSweep: 2500 },
+  curator: { monthly: 2500, firstSweep: 10000 },
+  scale: { monthly: 15000, firstSweep: 250000 },
 } as const;
 
 /**

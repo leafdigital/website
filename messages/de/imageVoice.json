@@ -169,7 +169,7 @@
   "pricing": {
     "kicker": "Preise",
     "title": "Die Magie passiert vor der Paywall",
-    "sub": "Beurteile die Texte an deinen eigenen Produkten, kostenlos, für immer. Wenn du buchst, schreibt der First Sweep deinen Rückstand vorab — das monatliche Kontingent hält danach nur noch neue Bilder abgedeckt.",
+    "sub": "Beurteile die Texte an deinen eigenen Produkten, kostenlos, für immer. Wenn du abonnierst, schreibt der First Sweep deinen Rückstand vorab, bis zum Kontingent deines Tarifs — danach deckt das Monatskontingent neue Bilder ab.",
     "period": "/Mon.",
     "featured": "Voller Umfang",
     "audit": {
@@ -184,10 +184,10 @@
     "keeper": {
       "name": "Keeper",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "Ganzer Katalog geschrieben — 7 Tage kostenlos testen",
+      "tagline": "Produktbilder beschrieben — 7 Tage kostenlos testen",
       "one": "Alles aus Audit",
-      "two": "<lead>First Sweep:</lead> dein Produktkatalog vorab geschrieben, nicht über Monate rationiert",
-      "three": "Monatliches Kontingent hält jedes neue Bild abgedeckt",
+      "two": "<lead>First Sweep für bis zu {sweep, number} Bilder</lead>, vorab geschrieben statt über Monate rationiert",
+      "three": "<lead>{monthly, number} Bilder pro Monat</lead> für neue Uploads",
       "four": "Autopilot: neue Bilder werden automatisch beschrieben — sobald du seinen Geschmack freigegeben hast",
       "five": "Wöchentliche Fortschrittsübersicht in dein Postfach, von einem Menschen unterschrieben",
       "cta": "Mit dem kostenlosen Scan starten"
@@ -195,10 +195,11 @@
     "curator": {
       "name": "Curator",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "Der ganze Shop spricht — 7 Tage kostenlos testen",
+      "tagline": "Produkt- und Theme-Bilder — 7 Tage kostenlos testen",
       "one": "Alles aus Keeper",
-      "two": "Theme-Bilder beschrieben — Banner, Slider, Sektionsbilder, nicht nur Produkte",
-      "three": "Mehr Spielraum für die Pflege aktiver Kataloge",
+      "two": "<lead>First Sweep für bis zu {sweep, number} Bilder</lead>, vorab geschrieben",
+      "three": "<lead>{monthly, number} Bilder pro Monat</lead> für neue Uploads",
+      "four": "Theme-Bilder beschrieben — Banner, Slider, Sektionsbilder, nicht nur Produkte",
       "cta": "Mit dem kostenlosen Scan starten"
     },
     "scale": {
@@ -207,7 +208,7 @@
       "tagline": "Für die größten Kataloge — ohne kostenlose Testphase",
       "one": "Alles aus Curator",
       "two": "<lead>First Sweep für bis zu {sweep, number} Bilder</lead> — auch die größten Kataloge in einem Durchgang beschrieben",
-      "three": "<lead>{monthly, number} Bilder pro Monat</lead>, damit jedes neue Bild abgedeckt bleibt",
+      "three": "<lead>{monthly, number} Bilder pro Monat</lead> für neue Uploads",
       "cta": "Mit dem kostenlosen Scan starten"
     },
     "trust": "Nichts hier läuft auf Vertrauen. Der Audit ist für immer kostenlos, die Texte beurteilst du an deinen eigenen Produkten, bevor du einen Cent zahlst, und jede Änderung ist 30 Tage lang widerrufbar. Das Einzige, was du glauben musst, ist dein eigener Scan.",
@@ -272,15 +273,15 @@
     },
     "firstSweep": {
       "q": "Was ist ein First Sweep, und was deckt das Monatskontingent ab?",
-      "a": "Der First Sweep schreibt deinen bestehenden Rückstand vorab, in Tagen — du wirst nicht über Monate rationiert. Danach muss das Monatskontingent nur noch mit neuen Bildern Schritt halten."
+      "a": "Der First Sweep schreibt deinen bestehenden Rückstand vorab, in Tagen, statt ihn über Monate zu rationieren — bis zu {keeperSweep, number} Bilder bei Keeper, {curatorSweep, number} bei Curator und {scaleSweep, number} bei Scale. Danach deckt das Monatskontingent neue Bilder ab."
     },
     "images": {
       "q": "Welche Bilder sind abgedeckt — nur Produkte?",
-      "a": "Keeper deckt deinen Produktkatalog ab. Curator deckt den ganzen Shop ab — Theme-Bilder, Banner, Slider, Section-Bilder. Der Audit zeigt dir beide Zahlen, damit du weißt, welche Stufe dein Shop wirklich braucht, bevor du zahlst."
+      "a": "Keeper beschreibt Produktbilder. Curator nimmt den Rest des Shops dazu — Theme-Bilder, Banner, Slider, Sektionsbilder. Das Audit zeigt dir beide Zahlen, damit du vor dem Bezahlen weißt, welchen Tarif dein Shop wirklich braucht."
     },
     "hugeCatalog": {
       "q": "Mein Katalog ist riesig — über 20.000 Bilder.",
-      "a": "Der First Sweep geht zuerst die Bilder an, die es nötig haben — fehlende und Müll-Beschreibungen zuerst, kein blinder Durchlauf über alles, was du besitzt. Und wenn die Obergrenze von Curator für einen Katalog deiner Größe immer noch nicht reicht, schreib uns: Wir finden gern eine Lösung. Dieses Gespräch ist für uns beide billiger als ein Plan, der nicht passt."
+      "a": "Der First Sweep nimmt sich zuerst die Bilder vor, die es nötig haben — fehlende und Junk-Beschreibungen zuerst, kein blinder Durchgang über alles, was du hast. Ist das immer noch mehr als die {curatorSweep, number} von Curator, nimmt der First Sweep von Scale bis zu {scaleSweep, number} Bilder, danach {scaleMonthly, number} pro Monat."
     }
   },
   "cta": {

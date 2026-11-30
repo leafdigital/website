@@ -1,4 +1,4 @@
-import { APP_NAME, PRICING } from "@/lib/constants";
+import { ALLOWANCE, APP_NAME, PRICING } from "@/lib/constants";
 
 export const meta = {
   title: "Image Voice vs AltText.ai",
@@ -59,8 +59,7 @@ spreading the work across months — the "several months" in the review above.
 {APP_NAME} prices the backlog instead of the image. Keeper is
 ${PRICING.keeper.toFixed(2)} a month and Curator is ${PRICING.curator.toFixed(2)},
 and both open with a **First Sweep** that writes the existing backlog up front,
-in days. The monthly allowance after that only has to keep up with what you
-upload next.
+in days — up to {ALLOWANCE.keeper.firstSweep.toLocaleString("en-US")} images on Keeper and {ALLOWANCE.curator.firstSweep.toLocaleString("en-US")} on Curator (Scale, at ${PRICING.scale.toFixed(2)}, takes {ALLOWANCE.scale.firstSweep.toLocaleString("en-US")}). The monthly allowance after that covers what you upload next.
 
 ## Where AltText.ai is better, and it genuinely is
 

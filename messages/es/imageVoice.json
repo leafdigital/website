@@ -169,7 +169,7 @@
   "pricing": {
     "kicker": "Precios",
     "title": "La magia ocurre antes del muro de pago",
-    "sub": "Juzga los textos en tus propios productos, gratis y para siempre. Cuando te suscribes, el First Sweep escribe de entrada todo lo pendiente — la cuota mensual solo se encarga de que las imágenes nuevas sigan cubiertas.",
+    "sub": "Juzga la redacción en tus propios productos, gratis, para siempre. Cuando te suscribes, el First Sweep escribe tu acumulado por adelantado, hasta la asignación de tu plan — después, la asignación mensual cubre las imágenes nuevas.",
     "period": "/mes",
     "featured": "Alcance total",
     "audit": {
@@ -184,10 +184,10 @@
     "keeper": {
       "name": "Keeper",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "Catálogo entero escrito — 7 días de prueba gratis",
+      "tagline": "Imágenes de producto escritas — 7 días de prueba gratis",
       "one": "Todo lo de Audit",
-      "two": "<lead>First Sweep:</lead> tu catálogo de productos escrito de entrada, no racionado durante meses",
-      "three": "La cuota mensual mantiene cubierta cada imagen nueva",
+      "two": "<lead>First Sweep de hasta {sweep, number} imágenes</lead>, escritas por adelantado, sin racionarlas durante meses",
+      "three": "<lead>{monthly, number} imágenes al mes</lead> para lo que subas nuevo",
       "four": "Piloto automático: las imágenes nuevas se describen solas — en cuanto has aprobado su criterio",
       "five": "Resumen semanal de avances en tu bandeja, firmado por una persona",
       "cta": "Empezar con el análisis gratis"
@@ -195,10 +195,11 @@
     "curator": {
       "name": "Curator",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "Toda la tienda habla — 7 días de prueba gratis",
+      "tagline": "Imágenes de producto y de tema — 7 días de prueba gratis",
       "one": "Todo lo de Keeper",
-      "two": "Imágenes del tema descritas — banners, sliders, imágenes de sección, no solo productos",
-      "three": "Más margen de mantenimiento, para catálogos activos",
+      "two": "<lead>First Sweep de hasta {sweep, number} imágenes</lead>, escritas por adelantado",
+      "three": "<lead>{monthly, number} imágenes al mes</lead> para lo que subas nuevo",
+      "four": "Imágenes del tema descritas — banners, sliders, imágenes de sección, no solo productos",
       "cta": "Empezar con el análisis gratis"
     },
     "scale": {
@@ -207,7 +208,7 @@
       "tagline": "Para los catálogos más grandes — sin prueba gratis",
       "one": "Todo lo de Curator",
       "two": "<lead>First Sweep de hasta {sweep, number} imágenes</lead> — los catálogos más grandes, descritos de una vez",
-      "three": "<lead>{monthly, number} imágenes al mes</lead> para mantener cubierta cada imagen nueva",
+      "three": "<lead>{monthly, number} imágenes al mes</lead> para lo que subas nuevo",
       "cta": "Empezar con el análisis gratis"
     },
     "trust": "Aquí nada se sostiene sobre la confianza. La auditoría es gratis para siempre, la escritura se juzga en tus propios productos antes de pagar un céntimo, y cada cambio es reversible durante 30 días. Lo único que te pedimos creer es tu propio análisis.",
@@ -272,15 +273,15 @@
     },
     "firstSweep": {
       "q": "¿Qué es un First Sweep y qué cubre la asignación mensual?",
-      "a": "El First Sweep escribe tu acumulado existente por adelantado, en días — no te raciona a lo largo de meses. Después, la asignación mensual solo tiene que seguir el ritmo de las imágenes nuevas."
+      "a": "El First Sweep escribe tu acumulado existente por adelantado, en días, en lugar de racionarlo durante meses — hasta {keeperSweep, number} imágenes en Keeper, {curatorSweep, number} en Curator y {scaleSweep, number} en Scale. Después, la asignación mensual cubre las imágenes nuevas."
     },
     "images": {
       "q": "¿Qué imágenes cubre — solo productos?",
-      "a": "Keeper cubre tu catálogo de productos. Curator cubre toda la tienda: imágenes del tema, banners, sliders, imágenes de secciones. La auditoría te muestra ambos números, así sabrás qué plan necesita de verdad tu tienda antes de pagar."
+      "a": "Keeper describe las imágenes de producto. Curator suma el resto de la tienda — imágenes del tema, banners, sliders, imágenes de sección. La auditoría te muestra ambas cifras, así sabrás qué plan necesita de verdad tu tienda antes de pagar."
     },
     "hugeCatalog": {
       "q": "Mi catálogo es enorme — más de 20.000 imágenes.",
-      "a": "El First Sweep va primero a por las imágenes que lo necesitan — las descripciones que faltan y las que son basura, no una pasada ciega por todo lo que tienes. Y si el techo de Curator sigue sin ser suficiente para un catálogo de tu tamaño, escríbenos y encontramos algo con mucho gusto. Esa conversación sale más barata para los dos que un plan que no encaja."
+      "a": "El First Sweep va primero a por las imágenes que lo necesitan — descripciones ausentes y basura primero, no una pasada a ciegas por todo lo que tienes. Si aun así superas las {curatorSweep, number} de Curator, el First Sweep de Scale llega hasta {scaleSweep, number} imágenes, y después {scaleMonthly, number} al mes."
     }
   },
   "cta": {

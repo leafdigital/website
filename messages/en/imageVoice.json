@@ -169,7 +169,7 @@
   "pricing": {
     "kicker": "Pricing",
     "title": "The magic happens before the paywall",
-    "sub": "Judge the writing on your own products, free, forever. When you subscribe, the First Sweep writes your backlog up front — the monthly allowance just keeps new images covered.",
+    "sub": "Judge the writing on your own products, free, forever. When you subscribe, the First Sweep writes your backlog up front, up to your plan’s allowance — then the monthly allowance covers new images.",
     "period": "/mo",
     "featured": "Full scope",
     "audit": {
@@ -184,10 +184,10 @@
     "keeper": {
       "name": "Keeper",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "Full catalog written — 7-day free trial",
+      "tagline": "Product images written — 7-day free trial",
       "one": "Everything in Audit",
-      "two": "<lead>First Sweep:</lead> your product catalog written up front, not rationed over months",
-      "three": "Monthly allowance keeps every new image covered",
+      "two": "<lead>First Sweep of up to {sweep, number} images</lead>, written up front, not rationed over months",
+      "three": "<lead>{monthly, number} images a month</lead> for new uploads",
       "four": "Autopilot: new images described automatically — once you’ve approved its taste",
       "five": "Weekly progress digest to your inbox, signed by a person",
       "cta": "Start with the free scan"
@@ -195,10 +195,11 @@
     "curator": {
       "name": "Curator",
       "price": "{amount, number, ::currency/USD}",
-      "tagline": "The whole store speaks — 7-day free trial",
+      "tagline": "Products and theme images — 7-day free trial",
       "one": "Everything in Keeper",
-      "two": "Theme images described — banners, sliders, section imagery, not just products",
-      "three": "More maintenance headroom, for active catalogs",
+      "two": "<lead>First Sweep of up to {sweep, number} images</lead>, written up front",
+      "three": "<lead>{monthly, number} images a month</lead> for new uploads",
+      "four": "Theme images described — banners, sliders, section imagery, not just products",
       "cta": "Start with the free scan"
     },
     "scale": {
@@ -207,7 +208,7 @@
       "tagline": "For the largest catalogs — no free trial",
       "one": "Everything in Curator",
       "two": "<lead>First Sweep of up to {sweep, number} images</lead> — the largest catalogs written in one go",
-      "three": "<lead>{monthly, number} images a month</lead> to keep every new one covered",
+      "three": "<lead>{monthly, number} images a month</lead> for new uploads",
       "cta": "Start with the free scan"
     },
     "trust": "Nothing here runs on trust. The audit is free forever, the writing is judged on your own products before you pay a cent, and every change is undoable for 30 days. The only thing we ask you to believe is your own scan.",
@@ -272,15 +273,15 @@
     },
     "firstSweep": {
       "q": "What’s a First Sweep, and what does the monthly allowance cover?",
-      "a": "The First Sweep writes your existing backlog up front, in days — you’re not rationed over months. After that, the monthly allowance only has to keep up with new images."
+      "a": "The First Sweep writes your existing backlog up front, in days, instead of rationing it over months — up to {keeperSweep, number} images on Keeper, {curatorSweep, number} on Curator and {scaleSweep, number} on Scale. After that, the monthly allowance covers new images."
     },
     "images": {
       "q": "Which images are covered — just products?",
-      "a": "Keeper covers your product catalog. Curator covers the whole store — theme images, banners, sliders, section imagery. The audit shows you both numbers, so you’ll know which tier your store actually needs before paying."
+      "a": "Keeper describes product images. Curator adds the rest of the store — theme images, banners, sliders, section imagery. The audit shows you both numbers, so you’ll know which tier your store actually needs before paying."
     },
     "hugeCatalog": {
       "q": "My catalog is huge — 20,000+ images.",
-      "a": "The First Sweep goes after the images that need it — missing and junk descriptions first, not a blind pass over everything you own. And if Curator’s ceiling still isn’t enough for a catalog your size, write to us and we’ll happily work something out. That conversation is cheaper for both of us than a plan that doesn’t fit."
+      "a": "The First Sweep goes after the images that need it — missing and junk descriptions first, not a blind pass over everything you own. If that is still more than Curator’s {curatorSweep, number}, Scale’s First Sweep takes up to {scaleSweep, number} images, then {scaleMonthly, number} a month."
     }
   },
   "cta": {
